@@ -238,9 +238,6 @@ plugin/                 # Claude Code 플러그인 (마켓플레이스: .claude-
 scripts/smoke.ts        # 실제 API로 전체 도구 점검
 test/                   # 가짜 fetch + 인메모리 MCP 클라이언트 테스트
 docs/public-apis.md     # 사용 가능한 공공 API 정리
-showcase/               # 포트폴리오 사이트가 빌드 시 읽는 소개 자료
-  showcase.json         #   소개, 링크, 설치 안내, 도구 분류
-  demos/*.json          #   데모 시나리오: 실제 실행 기록을 요약한 녹화본 (사이트에서 애니메이션으로 재생)
 ```
 
 ### 캐시 정책 (공공 API 일일 한도 보호)
