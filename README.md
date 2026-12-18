@@ -9,8 +9,6 @@
 공공데이터포털(data.go.kr)의 전국 버스 Open API를 AI 에이전트가 쓸 수 있게 만든 **MCP(Model Context Protocol) 서버**입니다.
 Claude Code, Claude Desktop, Cursor 같은 MCP 클라이언트에서 "시청역에서 106번 언제 와?" 같은 질문에 **실시간 데이터로** 답할 수 있습니다.
 
-**🌐 소개 페이지: [98woonho.github.io/projects/korea-transit-mcp](https://98woonho.github.io/projects/korea-transit-mcp)** (길 건너편 정류장 구분, 1회 환승, 운행관리 리포트 데모)
-
 <p align="center">
   <img src="docs/demo.svg" alt="Claude Code에서 대전 시청역 106번 버스 도착 정보를 조회하는 데모" width="860">
 </p>
